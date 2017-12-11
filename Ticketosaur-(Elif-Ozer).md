@@ -17,4 +17,19 @@ website so you can benefit from all our services.
 
 ![Register](https://cdn.pbrd.co/images/GXLGW07.png)
 
+Users can register by filling their first names, last names, required usernames, e-mails, and password. Username
+and e-mail information must be unique. After a successful register operation, users will be redirected to their home page.
+
 ![Login](https://cdn.pbrd.co/images/GXLHtwG.png)
+
+Users can login by providing their username/e-mail and password. After the login operation, they will be redirected
+to their home page.
+
+# User Home Page
+As soon as you are on your home page, you will see your settings. User home page can be improved in the following months. For now, you can update your first name, last name, username (if it is not already taken), e-mail (if it is not
+already registered) and password on your home page. This page also provides permanent account removal.
+To reach your home page, you can also click on the dropdown menu on the upper right corner.
+
+![UserHome](https://cdn.pbrd.co/images/GXLJkMf.png)
+
+![Dropdown](https://cdn.pbrd.co/images/GXLJyd2.png)
