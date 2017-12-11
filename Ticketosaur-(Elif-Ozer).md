@@ -32,17 +32,31 @@ To reach your home page, you can also click on the dropdown menu on the upper ri
 
 ![UserHome](https://cdn.pbrd.co/images/GXLJkMf.png)
 
+Dropdown menu can only be used by the registered users. By using the dropdown menu, users can go to their
+home pages or they can logout if they want to.
+
 ![Dropdown](https://cdn.pbrd.co/images/GXLJyd2.png)
 
 # Musician Page
 On this page, guest visitors can see the musician list and search for musicians. They do not have permission to add, update or delete musicians either.
 
-![Dropdown](https://cdn.pbrd.co/images/GXLM9yw.png)
+![MusicianGuest](https://cdn.pbrd.co/images/GXLM9yw.png)
 
 Registered users have the privilege of searching for musicians as well. They also have the privilege of getting detail information about the musicians. Detailed information can be reached by clicking the musician's name. This will toggle an information area about the musician.
 
-![Dropdown](https://cdn.pbrd.co/images/GXLOhhS.png)
+![MusicianRegistered](https://cdn.pbrd.co/images/GXLOhhS.png)
 
 Admin privileges consist of adding a new musician, updating an existing musician and deleting a musician.
 
-![Dropdown](https://cdn.pbrd.co/images/GXLOA5S.png)
+![MusicianAdmin](https://cdn.pbrd.co/images/GXLOA5S.png)
+
+# News Page
+On this page, guest visitors can see the top three latest updated news. They do not have the privilege of searching for news about specific musicians. They do not have permission to add, update or delete news either.
+
+Registered users can see all existing news. They have the privilege of searching for news as well. Search can be done by providing the musician's name.
+
+![NewsGuestRegistered](https://cdn.pbrd.co/images/GXLR7rm.png)
+
+Admin privileges consist of adding news, updating news and deleting news. Last update date and the creator of the news will be shown on the news box.
+
+![NewsAdmin](https://cdn.pbrd.co/images/GXLROzM.png)
