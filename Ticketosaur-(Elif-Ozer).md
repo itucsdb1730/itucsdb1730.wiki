@@ -2,3 +2,17 @@
 This is a database course project using Python, Flask and Postgresql. We implemented a e-commerce page for specifically selling tickets for concerts, and giving information regarding the concerts and musicians. In our user guide, we will navigate you through our website.
 
 ![Ticketosaur](https://cdn.pbrd.co/images/GXLFoQL.png)
+
+# Introduction Page
+This is the main page of our website Ticketosaur. On this page, you can navigate through our website by using the
+navigation bar above. You can also access the user account page by clicking Login or Register on the upper right
+corner. Clicking either links will take you to the user account page.
+
+## User Account Page (Login and Register Page)
+This is the page you face when you click Login or Register on the upper right corner.
+If you click Login, you will face with the login area which will require you to provide your username/e-mail and
+password to enter.
+If you click Register, you will face with the register area which will require you to fill a form to register on our
+website so you can benefit from all our services.
+
+![Account](https://cdn.pbrd.co/images/GXLGW07.png)
