@@ -15,4 +15,6 @@ password to enter.
 If you click Register, you will face with the register area which will require you to fill a form to register on our
 website so you can benefit from all our services.
 
-![Account](https://cdn.pbrd.co/images/GXLGW07.png)
+![Register](https://cdn.pbrd.co/images/GXLGW07.png)
+
+![Login](https://cdn.pbrd.co/images/GXLHtwG.png)
