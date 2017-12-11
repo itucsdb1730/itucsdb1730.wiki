@@ -33,3 +33,16 @@ To reach your home page, you can also click on the dropdown menu on the upper ri
 ![UserHome](https://cdn.pbrd.co/images/GXLJkMf.png)
 
 ![Dropdown](https://cdn.pbrd.co/images/GXLJyd2.png)
+
+# Musician Page
+On this page, guest visitors can see the musician list and search for musicians. They do not have permission to add, update or delete musicians either.
+
+![Dropdown](https://cdn.pbrd.co/images/GXLM9yw.png)
+
+Registered users have the privilege of searching for musicians as well. They also have the privilege of getting detail information about the musicians. Detailed information can be reached by clicking the musician's name. This will toggle an information area about the musician.
+
+![Dropdown](https://cdn.pbrd.co/images/GXLOhhS.png)
+
+Admin privileges consist of adding a new musician, updating an existing musician and deleting a musician.
+
+![Dropdown](https://cdn.pbrd.co/images/GXLOA5S.png)
